@@ -1,0 +1,58 @@
+/* N20 · Continuidad ante huracanes (experimento de validación). Identidad «cuaderno de campo»: papel crema, tinta, verde
+   manglar y mostaza de señal; la cabecera es el cuaderno del experimento con las 5 casillas vacías. Tokens en 3 capas. */
+@font-face{font-family:"Spectral";font-weight:700;font-display:swap;src:url(/fonts/Spectral-700.woff2) format("woff2")}
+@font-face{font-family:"Commissioner";font-weight:400;font-display:swap;src:url(/fonts/Commissioner-400.woff2) format("woff2")}
+@font-face{font-family:"Commissioner";font-weight:700;font-display:swap;src:url(/fonts/Commissioner-700.woff2) format("woff2")}
+@font-face{font-family:"Victor Mono";font-weight:400;font-display:swap;src:url(/fonts/VictorMono-400.woff2) format("woff2")}
+/* Capa 1 · primitivos */
+:root{--cream-50:#f7f3ea;--cream-0:#fffdf8;--cream-100:#ece6d8;--line-300:#cfc6b2;--ink-950:#1b1a17;--ink-600:#4f4a40;
+--mangrove-950:#1d2a24;--mangrove-900:#26372f;--mangrove-700:#34493e;--mangrove-text:#f3efe4;--mangrove-muted:#cdc6b3;--mustard-400:#e9b949;
+--rust-700:#8a3b12;--rust-300:#f0a878;--green-700:#1f6b3a;--green-300:#7fd99a;--amber-800:#8a4b00;--amber-300:#ffc46b;--red-700:#a61b1b;--red-300:#ff9d9d;
+--night-950:#121412;--night-900:#1b1e1b;--night-800:#242823;--night-600:#454b43;
+/* Capa 2 · semántica */
+--bg:var(--cream-50);--surface:var(--cream-0);--surface-2:var(--cream-100);--line:var(--line-300);--text:var(--ink-950);--muted:var(--ink-600);
+--link:var(--rust-700);--focus:var(--rust-700);--go:var(--green-700);--adjust:var(--amber-800);--stop:var(--red-700);
+--hero-bg:var(--mangrove-950);--hero-card:var(--mangrove-900);--hero-line:var(--mangrove-700);--hero-text:var(--mangrove-text);--hero-muted:var(--mangrove-muted);--hero-accent:var(--mustard-400);
+/* Capa 3 · componentes */
+--radius:6px;--wrap:1120px;--btn-bg:var(--mangrove-950);--btn-text:var(--mangrove-text);--btn-hot-bg:var(--mustard-400);--btn-hot-text:var(--mangrove-950)}
+@media (prefers-color-scheme:dark){:root{--bg:var(--night-950);--surface:var(--night-900);--surface-2:var(--night-800);--line:var(--night-600);--text:#ecebe4;--muted:#c2bfb3;
+--link:var(--rust-300);--focus:var(--mustard-400);--go:var(--green-300);--adjust:var(--amber-300);--stop:var(--red-300);--hero-bg:#141d19;--btn-bg:var(--mustard-400);--btn-text:var(--night-950)}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 "Commissioner",system-ui,sans-serif}
+a{color:var(--link)}h1,h2,h3{font-family:"Spectral",Georgia,serif;font-weight:700;line-height:1.12;margin:0 0 .5em}h2{font-size:clamp(1.6rem,3.2vw,2.3rem)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0}.skip:focus{left:16px;top:12px;z-index:9;background:var(--surface);color:var(--text);padding:10px 14px;border-radius:8px}
+.tag,.k,.cifra,.nhc,.slot{font-family:"Victor Mono",monospace}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 16px}section{padding:38px 0;border-top:1px solid var(--line)}.lead{max-width:72ch;color:var(--muted)}
+/* Hallmark: el cuaderno del experimento, con las 5 casillas de entrevista vacías (dato real) */
+.hallmark{background:var(--hero-bg);color:var(--hero-text)}.hallmark a{color:var(--hero-text)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:var(--wrap);margin:0 auto;padding:20px 16px 0}.tag{font-size:.84rem;color:var(--hero-muted)}
+.hero{max-width:var(--wrap);margin:0 auto;padding:24px 16px 44px;display:grid;grid-template-columns:1.25fr 1fr;gap:30px;align-items:start}@media (max-width:900px){.hero{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(2rem,4.4vw,3.1rem);max-width:24ch}.hero p{color:var(--hero-muted);max-width:62ch}.acciones{display:flex;flex-wrap:wrap;gap:10px}
+.cuaderno{background:var(--hero-card);border:1px solid var(--hero-line);border-radius:var(--radius);padding:18px;
+  background-image:repeating-linear-gradient(transparent 0 31px,var(--hero-line) 31px 32px)}
+.cuaderno h2{font-size:1.3rem;color:var(--hero-accent)}.cuaderno dl{margin:0;display:grid;gap:4px}.cuaderno dl div{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.cuaderno dt{color:var(--hero-muted)}.cuaderno dd{margin:0;font-weight:700}.cifra{color:var(--hero-accent);font-size:1.15rem}
+.slots{display:flex;gap:10px;margin:4px 0 14px}.slot{width:44px;height:44px;border:2px dashed var(--hero-accent);border-radius:50%}.slot.hecha{background:var(--hero-accent)}
+.nhc{font-size:.8rem;color:var(--hero-muted);margin:14px 0 0}
+.cta{display:inline-block;background:var(--btn-bg);color:var(--btn-text);font:700 1rem "Commissioner",sans-serif;text-decoration:none;padding:11px 16px;border-radius:var(--radius);border:2px solid transparent;cursor:pointer}
+.hallmark .cta{background:var(--btn-hot-bg);color:var(--btn-hot-text)}.cta.sec,.hallmark .cta.sec{background:transparent;color:inherit;border-color:currentColor}
+.pasos{padding-left:22px}.pasos li{margin-bottom:8px;max-width:76ch}
+.aviso{border-left:4px solid var(--link);background:var(--surface);padding:10px 14px;max-width:80ch}
+.tabla{overflow-x:auto}table{border-collapse:collapse;width:100%;background:var(--surface)}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{background:var(--surface-2)}tbody th{font-family:"Victor Mono",monospace}
+/* Tablero de entrevistas */
+.tab{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:22px;align-items:start}@media (max-width:900px){.tab{grid-template-columns:minmax(0,1fr)}}
+.entrevistas{display:grid;gap:12px}.entrevistas fieldset{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);margin:0;padding:10px 14px 14px;
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:8px 14px;min-width:0}
+.entrevistas legend{font:700 1.05rem "Spectral",serif;padding:0 4px}.entrevistas label{font-weight:700;font-size:.9rem;display:block}
+.entrevistas .c{display:flex;align-items:center;gap:8px}.entrevistas .c input{width:24px;height:24px;margin:0}
+select{font:inherit;font-size:.95rem;color:var(--text);background:var(--surface);border:1px solid var(--muted);border-radius:var(--radius);padding:7px 8px;width:100%}
+.entrevistas .cta{justify-self:start}
+.resultado{position:sticky;top:12px;background:var(--surface);border:1px solid var(--line);border-top:6px solid var(--link);border-radius:var(--radius);padding:16px}
+.resultado dl{margin:0 0 10px;display:grid;gap:6px}.resultado dl div{display:flex;justify-content:space-between;gap:10px}.resultado dt{color:var(--muted)}.resultado dd{margin:0;font-weight:700}
+.casillas{display:flex;gap:8px;margin-bottom:12px}.casilla{width:26px;height:26px;border:2px dashed var(--muted);border-radius:50%}.casilla.hecha{background:var(--link);border-style:solid;border-color:var(--link)}
+.decision{font:700 1.35rem/1.2 "Spectral",serif;margin:.2em 0}.decision.seguir{color:var(--go)}.decision.ajustar{color:var(--adjust)}.decision.cortar{color:var(--stop)}.decision.faltan{color:var(--muted)}
+.k{font-size:.85rem;color:var(--muted);margin:0}
+.reglas{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:0 0 14px}.regla{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px}
+.regla dt{font:700 1.2rem "Spectral",serif}.regla dd{margin:0}
+.docs li{margin-bottom:4px}footer{padding:28px 16px 40px;color:var(--muted);border-top:1px solid var(--line)}

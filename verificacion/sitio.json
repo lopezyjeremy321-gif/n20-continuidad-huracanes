@@ -1,0 +1,91 @@
+{
+ "axe": {
+  "/hurricane-continuity/ light": [],
+  "/es/continuidad-huracanes/ light": [],
+  "/hurricane-continuity/ dark": [],
+  "/es/continuidad-huracanes/ dark": []
+ },
+ "movil_sin_scroll_horizontal /hurricane-continuity/": true,
+ "movil_sin_scroll_horizontal /es/continuidad-huracanes/": true,
+ "cabecera": {
+  "slots": 5,
+  "slots_hechos": 0,
+  "texto": "Estado del experimento (real)\nEntrevistas hechas\n0 / 5\nHipótesis probadas\n0 / 5\nDías hasta la temporada 2027 (1 de junio)\n181\nFecha límite para decidir\n31 de marzo de 2027\nPrecio\nsin validar, no publicado\n\nFeed del Atlántico del NHC, leído el 2026-12-02 para la demo PP15: «The Atlantic hurricane season runs from June 1st through November 30th.»"
+ },
+ "tablero": {
+  "inicial": {
+   "hechas": "0 / 5",
+   "dolor": "0",
+   "pilotos": "0",
+   "presupuesto": "0",
+   "segmento": "—",
+   "decision": "Todavía no: menos de 5 entrevistas"
+  },
+  "seguir": {
+   "hechas": "5 / 5",
+   "dolor": "3",
+   "pilotos": "2",
+   "presupuesto": "1",
+   "segmento": "Empresa de zona franca",
+   "decision": "Seguir: construir la versión privada mínima"
+  },
+  "ajustar": {
+   "hechas": "5 / 5",
+   "dolor": "3",
+   "pilotos": "0",
+   "presupuesto": "1",
+   "segmento": "Empresa de zona franca",
+   "decision": "Ajustar: cambiar una cosa, 5 entrevistas más"
+  },
+  "vacio": {
+   "hechas": "0 / 5",
+   "dolor": "0",
+   "pilotos": "0",
+   "presupuesto": "0",
+   "segmento": "—",
+   "decision": "Todavía no: menos de 5 entrevistas"
+  },
+  "python": {
+   "seguir": {
+    "hechas": 5,
+    "con_dolor": 3,
+    "pilotos": 2,
+    "presupuesto": 1,
+    "decisores": 3,
+    "segmento_con_mas_dolor": "zona_franca",
+    "decision": "seguir"
+   },
+   "ajustar": {
+    "hechas": 5,
+    "con_dolor": 3,
+    "pilotos": 0,
+    "presupuesto": 1,
+    "decisores": 3,
+    "segmento_con_mas_dolor": "zona_franca",
+    "decision": "ajustar"
+   },
+   "vacio": {
+    "hechas": 0,
+    "con_dolor": 0,
+    "pilotos": 0,
+    "presupuesto": 0,
+    "decisores": 0,
+    "segmento_con_mas_dolor": null,
+    "decision": "faltan"
+   }
+  }
+ },
+ "archivos": {
+  "HIPOTESIS.md": true,
+  "GUION-ENTREVISTAS.md": true,
+  "INTERVIEW-SCRIPT.md": true,
+  "CRITERIO-CORTE.md": true,
+  "OFERTA-CONCEPTO.md": true,
+  "ACTORES-RD.md": true,
+  "MENSAJES-BORRADOR.md": true,
+  "LICITACIONES-DESPUES.md": true,
+  "REGISTRO-ENTREVISTAS.csv": true
+ },
+ "errores_js": [],
+ "axe_total": 0
+}

@@ -1,0 +1,14 @@
+# DECISIONES · N20
+
+| Fecha | Decisión | Por qué |
+|---|---|---|
+| 2026-12-02 | **El prompt N20 original (consultoría por procuración multilateral) se sustituye** por el ajuste de la lista auditada: «Continuidad ante huracanes para resorts y zonas francas (+ licitaciones después)», como **EXPERIMENTO** de oleada 3. | La lista auditada manda sobre los prompts: sin comprador probado y precio sin validar. |
+| 2026-12-02 | La página es de **validación**: hipótesis, guion de 5 entrevistas, tablero con criterio de corte, sin precios. | Lo pide el ajuste. Un test falla si aparece un precio fuera de las cifras de mercado citadas. |
+| 2026-12-02 | No se hicieron (todavía) el CV de consultor internacional, las plantillas de propuesta técnica/financiera ni el calendario de convocatorias que pedía el prompt original. `LICITACIONES-DESPUES.md` solo ordena qué investigar. | La vía de licitaciones queda «después» en la lista auditada; la nota de capacidades de 1 página ya está en PP15 (`docs/CAPACIDADES.md`). |
+| 2026-12-02 | Criterio de corte: seguir si ≥ 3/5 con dolor ≥ 2, ≥ 2 pilotos con fecha (con dolor) y ≥ 1 presupuesto con dueño; ajustar si ≥ 2 con dolor; si no, cortar. Fecha límite 31 mar 2027. **[inferencia] Jeremy debe aprobarlo.** | Umbrales razonables para una muestra pequeña; la fecha deja tiempo para pilotos antes del 1 de junio. |
+| 2026-12-02 | Modelo de precio a probar: instalación + mensualidad de temporada, **sin cifra**. **[inferencia] Jeremy debe aprobar cualquier precio.** | El prompt original pedía «precio de instalación + mensualidad de temporada [inferencia, validar]»; la lista auditada lo deja sin validar, así que se pregunta en la entrevista cuánto costó la última temporada. |
+| 2026-12-02 | Cifras de mercado (CREWS US$4,5M; GCF US$103,2M) citadas del prompt con sus URL, marcadas «no verificadas de nuevo aquí». | Regla del brief: cifras solo del prompt o de una fuente abierta. |
+| 2026-12-02 | Organizaciones a contactar (ASONAHORES, ADOZONA, CNZFE) sin sitio ni contacto verificados; ADOZONA con una nota de prensa como fuente. | Una búsqueda no encontró sus sitios oficiales; mejor marcarlo que inventarlo. |
+| 2026-12-02 | Hallmark: el «cuaderno del experimento» con 5 casillas vacías (0 entrevistas, dato real), 181 días hasta el 1 jun 2027 y la frase real del feed del NHC leída para PP15. | Datos reales del proyecto, sin inventar tracción. |
+| 2026-12-02 | Tablero sin almacenamiento ni envío (CSP `form-action 'none'`). | Es una herramienta de trabajo para Jeremy; las entrevistas reales se registran en el CSV del repo privado o local. |
+| 2026-12-02 | Fuentes: Spectral 700, Commissioner 400/700, Victor Mono 400 (OFL-1.1, Fontsource 5.3 vía jsDelivr). | Combinación no usada en los otros proyectos; permiso de descargas abiertas (2026-12-02). |
