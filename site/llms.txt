@@ -1,0 +1,13 @@
+# Hurricane continuity for Dominican resorts: validation
+
+> Not for sale yet: five interviews with resorts, free-trade zones and logistics firms in the Dominican Republic decide if staff alerts are worth building.
+
+## Pages
+- [Hurricane continuity for Dominican resorts: validation](https://n20-continuidad-huracanes.vercel.app/hurricane-continuity/): Not for sale yet: five interviews with resorts, free-trade zones and logistics firms in the Dominican Republic decide if staff alerts are worth building.
+- [Continuidad ante huracanes para resorts en RD: validación](https://n20-continuidad-huracanes.vercel.app/es/continuidad-huracanes/): Aún no está a la venta: cinco entrevistas con resorts, zonas francas y operadores logísticos en RD deciden si vale la pena construir avisos al personal.
+
+## About
+- Built and operated by Jeiperd Solutions (Jeremy López, Dominican Republic). All services and case studies: https://jeiperd-servicios.vercel.app/all-services/
+- Contact: jeremy@jeiperdservices.com
+
+<!-- generado por scripts/seo.py -->
