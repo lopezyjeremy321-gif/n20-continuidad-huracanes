@@ -1,0 +1,20 @@
+{
+  "/hurricane-continuity/": {
+    "title": "Hurricane continuity for Dominican resorts: validation",
+    "description": "Not for sale yet: five interviews with resorts, free-trade zones and logistics firms in the Dominican Republic decide if staff alerts are worth building."
+  },
+  "/": {
+    "title": "Hurricane continuity for Dominican resorts: validation",
+    "description": "Not for sale yet: five interviews with resorts, free-trade zones and logistics firms in the Dominican Republic decide if staff alerts are worth building.",
+    "canonical": "https://n20-continuidad-huracanes.vercel.app/hurricane-continuity/"
+  },
+  "/es/continuidad-huracanes/": {
+    "title": "Continuidad ante huracanes para resorts en RD: validación",
+    "description": "Aún no está a la venta: cinco entrevistas con resorts, zonas francas y operadores logísticos en RD deciden si vale la pena construir avisos al personal."
+  },
+  "/es/": {
+    "title": "Continuidad ante huracanes para resorts en RD: validación",
+    "description": "Aún no está a la venta: cinco entrevistas con resorts, zonas francas y operadores logísticos en RD deciden si vale la pena construir avisos al personal.",
+    "canonical": "https://n20-continuidad-huracanes.vercel.app/es/continuidad-huracanes/"
+  }
+}
