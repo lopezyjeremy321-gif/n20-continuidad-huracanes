@@ -23,6 +23,182 @@
     {
       "q": "Is there a demo of the hurricane alert system I can look at?",
       "a": "Yes, the technical proof is a public demo, PP15, with fictitious shelters and simulated sending. It is a demo, not a client deployment."
+    },
+    {
+      "q": "What exactly would the hurricane continuity system do if it gets built?",
+      "a": "Four things: internal alerts approved by the crisis manager, a shutdown checklist by area, facility status the day after and a log of who approved what and when. For now it is an idea being validated, not a product."
+    },
+    {
+      "q": "What kind of companies in the Dominican Republic is this idea meant for?",
+      "a": "Resorts, free-trade-zone companies and logistics operators or warehouses in the DR, which have staff, facilities and sometimes guests or customers to notify."
+    },
+    {
+      "q": "Would hurricane alerts also reach guests who don't speak Spanish?",
+      "a": "That is the idea: one message for staff and another for guests or customers, in Spanish and English, sent only after the crisis manager approves it."
+    },
+    {
+      "q": "What is the area-by-area shutdown checklist before a hurricane?",
+      "a": "It is a list of steps to close down each area of the facility, with an owner and a time for each step, so everyone knows what was done and by whom."
+    },
+    {
+      "q": "How would a resort know the morning after a hurricane which areas are still working?",
+      "a": "Through facility status: each area owner marks their area as operational, damaged or closed from a phone, even with weak signal, instead of walking the whole site or calling one by one."
+    },
+    {
+      "q": "What would the log of who approved each alert be useful for?",
+      "a": "To be able to show the insurer or the head office what was communicated, who approved it and when. It is not insurance or legal advice."
+    },
+    {
+      "q": "Does this system replace the COE or official hurricane warnings?",
+      "a": "No. It does not replace the COE or any official warning and does not issue public alerts; it only prepares internal messages that point to official information."
+    },
+    {
+      "q": "Why don't the staff alerts include their own safety instructions?",
+      "a": "So they never contradict the authorities. The alerts always point to official information from the COE, INDOMET or the NHC and never speak on behalf of any authority."
+    },
+    {
+      "q": "Is this a hurricane emergency plan for my hotel?",
+      "a": "No. It is not an emergency plan or legal or insurance advice; it would be a tool to notify, shut down and check facilities with human approval."
+    },
+    {
+      "q": "Would using this system help my company meet safety regulations?",
+      "a": "No compliance with any rule is promised. This is not legal advice; that decision belongs to your company and its advisor."
+    },
+    {
+      "q": "Why do interviews before building a hurricane alert system?",
+      "a": "To avoid building something nobody needs. The interviews must show that the problem is real, that someone has a budget and that two companies will set a pilot date."
+    },
+    {
+      "q": "Who is being sought for interviews about hurricane preparedness?",
+      "a": "Two resorts, two free-trade-zone companies and one logistics operator or warehouse, ideally in different provinces such as La Altagracia, Samaná, Puerto Plata and Santo Domingo."
+    },
+    {
+      "q": "Who in my company should take part in the interview?",
+      "a": "At a resort, the security, operations or HR manager; in a free trade zone, the plant or industrial safety manager. What matters is someone who handled the last warning firsthand."
+    },
+    {
+      "q": "Is the hurricane interview recorded?",
+      "a": "Only with your explicit permission. If you do not give it, notes are taken instead."
+    },
+    {
+      "q": "Will you try to sell me something during the interview?",
+      "a": "No. The interview is about understanding how you prepare today, with no selling and no price mentioned; the demo is shown only at the end if there is interest."
+    },
+    {
+      "q": "Would I have to share data about my staff or guests in the interview?",
+      "a": "No. At this stage no staff or guest data is requested; the talk is only about how the last warning played out."
+    },
+    {
+      "q": "What questions are asked in the interview about the last hurricane season?",
+      "a": "What happened last time step by step, who heard first and from where, how staff were notified, who decides the messages, how shutdown works, how you know what is running the next day and which budget a solution would come from."
+    },
+    {
+      "q": "How can I volunteer for a hurricane continuity interview?",
+      "a": "You can book a 25-minute conversation from the page or write to jeremy@jeiperdservices.com."
+    },
+    {
+      "q": "What would the hurricane alert system pilot involve?",
+      "a": "A one-week drill in April or May, at no cost, using the alert demo with crisis manager approval. If you accept, a date and a responsible person are set."
+    },
+    {
+      "q": "Why would the pilot need to finish before June 1?",
+      "a": "Because, according to the NHC, the Atlantic hurricane season runs from June 1 through November 30. A pilot that starts in June comes too late for that season."
+    },
+    {
+      "q": "How is each company's pain measured in the interviews?",
+      "a": "On a 0 to 3 scale: 0 recalls no problems, 1 a minor annoyance, 2 it cost money, hours or a real scare, and 3 a serious or repeated problem described in detail."
+    },
+    {
+      "q": "Is notifying staff through WhatsApp groups and phone calls before a hurricane a real problem?",
+      "a": "That is exactly what is being tested. The first hypothesis says it is a manual process today that fails or arrives late, and it is confirmed only if companies describe a recent, concrete case."
+    },
+    {
+      "q": "Why would the crisis manager need to approve every alert before it goes out?",
+      "a": "Because one hypothesis is that managers fear unauthorized messages or ones that contradict the COE. With prior approval, nothing goes out unless someone with authority reviews it."
+    },
+    {
+      "q": "What would happen to an alert the crisis manager does not approve?",
+      "a": "It would not go out. As in the PP15 demo, the prepared alert waits for approval and is not sent without it."
+    },
+    {
+      "q": "What is the interview board on the page?",
+      "a": "A tool where each interview is recorded (segment, pain, current process, budget, pilot) and that applies the continue, adjust or stop rule on its own. It is empty today because none have been done."
+    },
+    {
+      "q": "Is what I type into the interview board saved or sent anywhere?",
+      "a": "No. The board does not send or store anything anywhere; what you type stays on that browser page."
+    },
+    {
+      "q": "What does it mean if the experiment comes out as adjust?",
+      "a": "That at least 2 interviews showed pain of 2 or more without reaching continue. One thing is changed, such as the segment or the offer, and 5 more interviews are done, only once."
+    },
+    {
+      "q": "What happens if the interviews come out as stop?",
+      "a": "The private version is stopped. The PP15 demo stays as a portfolio piece and the tender path follows its own calendar."
+    },
+    {
+      "q": "What happens if the interviews say continue?",
+      "a": "A minimal private version is built on top of the PP15 demo and the pilots run before June 1, 2027. Only then is a price set."
+    },
+    {
+      "q": "Why does the rule require 3 of 5 companies with pain and 2 dated pilots?",
+      "a": "Three of five is a majority: with fewer, the problem exists but is not widespread. Two dated pilots separate polite interest from commitment. They are reasonable thresholds for a small sample, not a statistic."
+    },
+    {
+      "q": "Can the cutoff thresholds be changed halfway through the experiment?",
+      "a": "No. The decision is made after the 5 interviews, never before, and the thresholds are not changed along the way."
+    },
+    {
+      "q": "How many interviews have been done so far in the experiment?",
+      "a": "Zero of five, and zero of five hypotheses tested. The page shows exactly that in the experiment status."
+    },
+    {
+      "q": "What is INDOMET and why does it appear in the alerts?",
+      "a": "It is the Dominican Republic's official weather source, formerly called ONAMET. Internal alerts would point to what INDOMET, the COE and the NHC publish."
+    },
+    {
+      "q": "What is the COE in the Dominican Republic?",
+      "a": "The Emergency Operations Center, one of the official sources the alerts would point to. It is not a client of this project and nothing is asked of it at this stage."
+    },
+    {
+      "q": "Why are warnings from the US National Hurricane Center also used?",
+      "a": "Because the National Hurricane Center publishes public advisories for the Atlantic. The PP15 demo reads its feed, and internal alerts would point to that official information."
+    },
+    {
+      "q": "Does the PP15 demo send real messages to people?",
+      "a": "No. It uses fictional shelters and simulated sending, so you can see the approval flow without actually notifying anyone."
+    },
+    {
+      "q": "Will you offer this service in multilateral agency tenders?",
+      "a": "Later, not now. Those projects go through formal procurement with 6 to 18 month cycles, and a finished private pilot would be the credential for that path."
+    },
+    {
+      "q": "How much money is there in early warning projects in the Dominican Republic and the Caribbean?",
+      "a": "The page cites two figures without re-verifying them: CREWS Dominican Republic with US$4.5M from May 2026 to May 2030, and the GCF with US$103.2M for early warning systems in 7 countries."
+    },
+    {
+      "q": "Why is there no published price for the hurricane alerts?",
+      "a": "To avoid guessing it. The figure will come from what each company says the last season cost them, and any price gets approved before it is shared with a client."
+    },
+    {
+      "q": "What if my company already uses a system to notify staff?",
+      "a": "A conversation is still useful. The board records each company's current process (none, paper, WhatsApp groups or calls, or a system), and learning what already works is part of the point."
+    },
+    {
+      "q": "What is asked about budget in the interview?",
+      "a": "Which budget a solution would come from, who signs off on it and, if known, roughly what the last season cost them. No price of our own is mentioned."
+    },
+    {
+      "q": "Who is behind the hurricane continuity experiment?",
+      "a": "Jeremy López, of Jeiperd Solutions, in the Dominican Republic (UTC-4). The experiment uses no client data."
+    },
+    {
+      "q": "Is the experiment page's code open source?",
+      "a": "Yes, the repository code is published under the MIT license, and the fonts are under the SIL Open Font License."
+    },
+    {
+      "q": "Do I need an approved budget to take part in the interview?",
+      "a": "No. It is enough to share how the last warning went; whether there is a budget is one of the things to learn, not a requirement."
     }
   ],
   "/es/": [
@@ -49,6 +225,182 @@
     {
       "q": "¿Hay una demo del sistema de alertas de huracán que pueda ver?",
       "a": "Sí, la prueba técnica es una demo pública, PP15, con refugios ficticios y envío simulado. Es una demo, no una instalación en un cliente."
+    },
+    {
+      "q": "¿Qué haría exactamente el sistema de continuidad ante huracanes si llega a construirse?",
+      "a": "Cuatro cosas: avisos internos que aprueba el gerente de crisis, una lista de cierre por área, el estado de las instalaciones el día después y un registro de quién aprobó qué y cuándo. Por ahora es una idea en validación, no un producto."
+    },
+    {
+      "q": "¿Para qué tipo de empresas en República Dominicana está pensada esta idea?",
+      "a": "Para resorts, empresas de zona franca y operadores logísticos o almacenes en RD, que tienen personal, instalaciones y a veces huéspedes o clientes a quienes avisar."
+    },
+    {
+      "q": "¿Los avisos de huracán llegarían también a los huéspedes que no hablan español?",
+      "a": "Esa es la idea: un mensaje para empleados y otro para huéspedes o clientes, en español y en inglés, que solo sale tras la aprobación del gerente de crisis."
+    },
+    {
+      "q": "¿Qué es la lista de cierre por área antes de un huracán?",
+      "a": "Es una lista de pasos para cerrar cada área de la instalación, con un responsable y la hora de cada paso, para que se sepa qué se hizo y quién lo hizo."
+    },
+    {
+      "q": "¿Cómo sabría un resort la mañana después del huracán qué áreas siguen funcionando?",
+      "a": "Con el estado de instalaciones: cada responsable marca su área como operativa, con daños o cerrada desde el teléfono, aunque haya poca señal, en lugar de recorrer todo a pie o llamar uno por uno."
+    },
+    {
+      "q": "¿Para qué serviría el registro de quién aprobó cada aviso?",
+      "a": "Para poder mostrar a la aseguradora o a la casa matriz qué se comunicó, quién lo aprobó y cuándo. No es asesoría de seguros ni legal."
+    },
+    {
+      "q": "¿Este sistema reemplaza al COE o a los avisos oficiales de huracán?",
+      "a": "No. No sustituye al COE ni a ningún aviso oficial y no emite alertas públicas; solo prepara avisos internos que remiten a la información oficial."
+    },
+    {
+      "q": "¿Por qué los avisos al personal no incluyen instrucciones de seguridad propias?",
+      "a": "Para no contradecir a las autoridades. Los avisos siempre remiten a la información oficial del COE, el INDOMET o el NHC y no hablan en nombre de ninguna autoridad."
+    },
+    {
+      "q": "¿Es esto un plan de emergencias para huracanes para mi hotel?",
+      "a": "No. No es un plan de emergencias ni una asesoría legal o de seguros; sería una herramienta para avisar, cerrar y revisar instalaciones con aprobación humana."
+    },
+    {
+      "q": "¿Usar este sistema ayudaría a mi empresa a cumplir las normas de seguridad?",
+      "a": "No se promete el cumplimiento de ninguna norma. Esto no es asesoría legal; esa decisión le corresponde a su empresa con su asesor."
+    },
+    {
+      "q": "¿Por qué hacer entrevistas antes de construir un sistema de alertas de huracán?",
+      "a": "Para no construir algo que nadie necesita. Las entrevistas deben mostrar que el problema es real, que alguien tiene presupuesto y que dos empresas ponen fecha a un piloto."
+    },
+    {
+      "q": "¿A quién se busca entrevistar sobre preparación para huracanes?",
+      "a": "A dos resorts, dos empresas de zona franca y un operador logístico o almacén, idealmente en provincias distintas como La Altagracia, Samaná, Puerto Plata y Santo Domingo."
+    },
+    {
+      "q": "¿Qué cargo de mi empresa debería participar en la entrevista?",
+      "a": "En un resort, la gerencia de seguridad, operaciones o recursos humanos; en zona franca, la gerencia de planta o de seguridad industrial. Lo importante es quien vivió el último aviso de cerca."
+    },
+    {
+      "q": "¿Se graba la entrevista sobre huracanes?",
+      "a": "Solo con su permiso expreso. Si no lo da, se toman notas."
+    },
+    {
+      "q": "¿Me van a intentar vender algo durante la entrevista?",
+      "a": "No. La entrevista es para entender cómo se preparan hoy, sin vender y sin decir un precio; la demo solo se enseña al final si hay interés."
+    },
+    {
+      "q": "¿Tendría que compartir datos de mis empleados o huéspedes en la entrevista?",
+      "a": "No. En esta fase no se piden datos de empleados ni de huéspedes; solo se habla de cómo se vivió el último aviso."
+    },
+    {
+      "q": "¿Qué preguntas se hacen en la entrevista sobre la última temporada de huracanes?",
+      "a": "Qué pasó la última vez paso a paso, quién se enteró primero y por dónde, cómo se avisó al personal, quién decide los mensajes, cómo funciona el cierre, cómo saben qué opera al día siguiente y de qué presupuesto saldría una solución."
+    },
+    {
+      "q": "¿Cómo puedo ofrecerme para una entrevista sobre continuidad ante huracanes?",
+      "a": "Puede agendar una conversación de 25 minutos desde la página o escribir a jeremy@jeiperdservices.com."
+    },
+    {
+      "q": "¿En qué consistiría el piloto del sistema de alertas de huracán?",
+      "a": "En una semana de simulacro en abril o mayo, sin costo, usando la demo de avisos con aprobación del gerente de crisis. Si acepta, se fija una fecha y una persona responsable."
+    },
+    {
+      "q": "¿Por qué el piloto tendría que terminar antes del 1 de junio?",
+      "a": "Porque, según el NHC, la temporada de huracanes del Atlántico va del 1 de junio al 30 de noviembre. Un piloto que empiece en junio llega tarde para esa temporada."
+    },
+    {
+      "q": "¿Cómo se mide el dolor de cada empresa en las entrevistas?",
+      "a": "Con una escala de 0 a 3: 0 no recuerda problemas, 1 molestia menor, 2 le costó dinero, horas o un susto real, y 3 problema grave o repetido que cuenta con detalle."
+    },
+    {
+      "q": "¿Avisar al personal por grupos de WhatsApp y llamadas antes de un huracán es un problema real?",
+      "a": "Es justo lo que se quiere comprobar. La primera hipótesis dice que hoy es un proceso manual que falla o llega tarde, y se confirma solo si las empresas cuentan un caso reciente y concreto."
+    },
+    {
+      "q": "¿Por qué el gerente de crisis tendría que aprobar cada aviso antes de que salga?",
+      "a": "Porque una hipótesis es que los gerentes temen mensajes no autorizados o que contradigan al COE. Con aprobación previa, nada sale sin que alguien con autoridad lo revise."
+    },
+    {
+      "q": "¿Qué pasaría con un aviso que el gerente de crisis no aprueba?",
+      "a": "No saldría. Igual que en la demo PP15, el aviso preparado espera la aprobación y sin ella no se envía."
+    },
+    {
+      "q": "¿Qué es el tablero de entrevistas de la página?",
+      "a": "Una herramienta donde se anota cada entrevista (segmento, dolor, proceso actual, presupuesto, piloto) y que aplica sola el criterio de seguir, ajustar o cortar. Hoy está vacío porque no se ha hecho ninguna."
+    },
+    {
+      "q": "¿Se guarda o se envía lo que escribo en el tablero de entrevistas?",
+      "a": "No. El tablero no envía ni guarda nada en ningún sitio; lo que se escribe se queda en esa página del navegador."
+    },
+    {
+      "q": "¿Qué significa que el experimento dé «ajustar»?",
+      "a": "Que al menos 2 entrevistas mostraron dolor de 2 o más sin llegar a «seguir». Se cambia una sola cosa, como el segmento o la oferta, y se hacen 5 entrevistas más, una sola vez."
+    },
+    {
+      "q": "¿Qué pasa si el resultado de las entrevistas es «cortar»?",
+      "a": "Se para la versión privada. La demo PP15 queda como portafolio y la vía de licitaciones sigue su propio calendario."
+    },
+    {
+      "q": "¿Qué pasa si las entrevistas dicen «seguir»?",
+      "a": "Se construye una versión privada mínima sobre la demo PP15 y se hacen los pilotos antes del 1 de junio de 2027. Solo entonces se fija un precio."
+    },
+    {
+      "q": "¿Por qué el criterio pide 3 de 5 empresas con dolor y 2 pilotos con fecha?",
+      "a": "Tres de cinco es la mayoría: con menos, el problema existe pero no es general. Dos pilotos con fecha separan el interés educado del compromiso. Son umbrales razonables para una muestra pequeña, no una estadística."
+    },
+    {
+      "q": "¿Se pueden cambiar los umbrales del criterio de corte a mitad del experimento?",
+      "a": "No. La decisión se toma después de las 5 entrevistas, nunca antes, y los umbrales no se cambian por el camino."
+    },
+    {
+      "q": "¿Cuántas entrevistas se han hecho hasta ahora en el experimento?",
+      "a": "Cero de cinco, y cero de cinco hipótesis probadas. La página lo muestra tal cual en el estado del experimento."
+    },
+    {
+      "q": "¿Qué es el INDOMET y por qué aparece en los avisos?",
+      "a": "Es la fuente meteorológica oficial de República Dominicana, antes llamada ONAMET. Los avisos internos remitirían a lo que publiquen el INDOMET, el COE y el NHC."
+    },
+    {
+      "q": "¿Qué es el COE en República Dominicana?",
+      "a": "El Centro de Operaciones de Emergencias, una de las fuentes oficiales a las que remitirían los avisos. No es cliente de este proyecto y no se le pide nada en esta fase."
+    },
+    {
+      "q": "¿Por qué se usan también los avisos del NHC de Estados Unidos?",
+      "a": "Porque el Centro Nacional de Huracanes publica avisos públicos para el Atlántico. La demo PP15 lee su feed, y los avisos internos remitirían a esa información oficial."
+    },
+    {
+      "q": "¿La demo PP15 envía mensajes reales a personas?",
+      "a": "No. Usa refugios ficticios y un envío simulado, así que sirve para ver el flujo de aprobación sin avisar a nadie de verdad."
+    },
+    {
+      "q": "¿Vas a ofrecer este servicio en licitaciones de organismos multilaterales?",
+      "a": "Después, no ahora. Esos proyectos se licitan por procuración formal con ciclos de 6 a 18 meses, y un piloto privado terminado sería la credencial para esa vía."
+    },
+    {
+      "q": "¿Cuánto dinero hay en proyectos de alerta temprana en República Dominicana y el Caribe?",
+      "a": "La página cita, sin verificarlas de nuevo, dos cifras: CREWS República Dominicana con US$4,5M de mayo de 2026 a mayo de 2030, y el GCF con US$103,2M para sistemas de alerta temprana en 7 países."
+    },
+    {
+      "q": "¿Por qué no hay un precio publicado para las alertas de huracán?",
+      "a": "Para no adivinarlo. La cifra saldrá de lo que cada empresa diga en la entrevista que le costó la última temporada, y cualquier precio se aprueba antes de decírselo a un cliente."
+    },
+    {
+      "q": "¿Qué pasa si mi empresa ya usa un sistema para avisar al personal?",
+      "a": "Igual sirve conversar. El tablero registra el proceso actual de cada empresa (ninguno, papel, grupos de WhatsApp o llamadas, o un sistema), y saber qué funciona ya es parte del aprendizaje."
+    },
+    {
+      "q": "¿Qué se pregunta sobre el presupuesto en la entrevista?",
+      "a": "De qué presupuesto saldría una solución, quién lo firma y, si lo sabe, cuánto les costó aproximadamente la última temporada. No se menciona ningún precio propio."
+    },
+    {
+      "q": "¿Quién está detrás del experimento de continuidad ante huracanes?",
+      "a": "Jeremy López, de Jeiperd Solutions, en República Dominicana (UTC-4). El experimento no usa datos de clientes."
+    },
+    {
+      "q": "¿El código de la página del experimento es abierto?",
+      "a": "Sí, el código del repositorio se publica con licencia MIT, y las fuentes tipográficas van bajo SIL Open Font License."
+    },
+    {
+      "q": "¿Hay que tener un presupuesto aprobado para participar en la entrevista?",
+      "a": "No. Basta con contar cómo se vivió el último aviso; si hay o no presupuesto es una de las cosas que se quiere entender, no un requisito."
     }
   ]
 }
