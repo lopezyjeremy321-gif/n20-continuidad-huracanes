@@ -1,0 +1,22 @@
+{
+ "nodos": [
+  {
+   "@type": "Service",
+   "name": "Hurricane staff alerts for Dominican resorts",
+   "description": "Not for sale yet: five interviews with Dominican resorts, free-trade zones and logistics firms decide if staff alerts get built. Talk for 25 minutes.",
+   "url": "https://n20-continuidad-huracanes.vercel.app/",
+   "serviceType": "Hurricane staff alerts for Dominican resorts",
+   "areaServed": "Remote"
+  },
+  {
+   "@type": "SoftwareSourceCode",
+   "name": "Hurricane staff alerts for Dominican resorts (demo code)",
+   "codeRepository": "https://github.com/lopezyjeremy321-gif/n20-continuidad-huracanes",
+   "url": "https://n20-continuidad-huracanes.vercel.app/",
+   "description": "Public source code of the demo shown on this page."
+  }
+ ],
+ "rutas": [
+  "/"
+ ]
+}
