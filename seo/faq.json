@@ -2,7 +2,7 @@
   "/": [
     {
       "q": "Can I buy a hurricane staff alert system for my resort in the Dominican Republic for the 2027 season?",
-      "a": "Not yet: this is an experiment and nothing is for sale. Five interviews with resorts, free-trade-zone companies and logistics operators must first show that the problem is real, that someone owns a budget and that two companies will put a pilot date in the calendar."
+      "a": "Not yet: this is an experiment and nothing is for sale. Five interviews with resorts, free-trade-zone companies and logistics operators must first show that the problem exists, that someone owns a budget and that two companies will put a pilot date in the calendar."
     },
     {
       "q": "How much will hurricane continuity alerts cost a resort or free-trade-zone company?",
@@ -66,7 +66,7 @@
     },
     {
       "q": "Why do interviews before building a hurricane alert system?",
-      "a": "To avoid building something nobody needs. The interviews must show that the problem is real, that someone has a budget and that two companies will set a pilot date."
+      "a": "To avoid building something nobody needs. The interviews must show that the problem exists, that someone has a budget and that two companies will set a pilot date."
     },
     {
       "q": "Who is being sought for interviews about hurricane preparedness?",
@@ -106,7 +106,7 @@
     },
     {
       "q": "How is each company's pain measured in the interviews?",
-      "a": "On a 0 to 3 scale: 0 recalls no problems, 1 a minor annoyance, 2 it cost money, hours or a real scare, and 3 a serious or repeated problem described in detail."
+      "a": "On a 0 to 3 scale: 0 recalls no problems, 1 a minor annoyance, 2 it cost money, hours or a serious scare, and 3 a serious or repeated problem described in detail."
     },
     {
       "q": "Is notifying staff through WhatsApp groups and phone calls before a hurricane a real problem?",
@@ -204,7 +204,7 @@
   "/es/": [
     {
       "q": "¿Puedo contratar un sistema de alertas de huracán para el personal de mi resort en República Dominicana para la temporada 2027?",
-      "a": "Todavía no: es un experimento y no hay nada a la venta. Antes, cinco entrevistas con resorts, empresas de zona franca y operadores logísticos deben mostrar que el problema es real, que alguien tiene un presupuesto y que dos empresas pondrán fecha a un piloto."
+      "a": "Todavía no: es un experimento y no hay nada a la venta. Antes, cinco entrevistas con resorts, empresas de zona franca y operadores logísticos deben mostrar que el problema existe, que alguien tiene un presupuesto y que dos empresas pondrán fecha a un piloto."
     },
     {
       "q": "¿Cuánto costarán las alertas de continuidad ante huracanes para un resort o una empresa de zona franca?",
@@ -268,7 +268,7 @@
     },
     {
       "q": "¿Por qué hacer entrevistas antes de construir un sistema de alertas de huracán?",
-      "a": "Para no construir algo que nadie necesita. Las entrevistas deben mostrar que el problema es real, que alguien tiene presupuesto y que dos empresas ponen fecha a un piloto."
+      "a": "Para no construir algo que nadie necesita. Las entrevistas deben mostrar que el problema existe, que alguien tiene presupuesto y que dos empresas ponen fecha a un piloto."
     },
     {
       "q": "¿A quién se busca entrevistar sobre preparación para huracanes?",
@@ -308,7 +308,7 @@
     },
     {
       "q": "¿Cómo se mide el dolor de cada empresa en las entrevistas?",
-      "a": "Con una escala de 0 a 3: 0 no recuerda problemas, 1 molestia menor, 2 le costó dinero, horas o un susto real, y 3 problema grave o repetido que cuenta con detalle."
+      "a": "Con una escala de 0 a 3: 0 no recuerda problemas, 1 molestia menor, 2 le costó dinero, horas o un buen susto, y 3 problema grave o repetido que cuenta con detalle."
     },
     {
       "q": "¿Avisar al personal por grupos de WhatsApp y llamadas antes de un huracán es un problema real?",

@@ -1,20 +1,20 @@
 {
   "/hurricane-continuity/": {
-    "title": "Hurricane continuity for Dominican resorts: validation",
-    "description": "Not for sale yet: five interviews with resorts, free-trade zones and logistics firms in the Dominican Republic decide if staff alerts are worth building."
+    "title": "Hurricane staff alerts for Dominican resorts | Jeiperd",
+    "description": "Not for sale yet: five interviews with Dominican resorts, free-trade zones and logistics firms decide if staff alerts get built. Talk for 25 minutes."
   },
   "/": {
-    "title": "Hurricane continuity for Dominican resorts: validation",
-    "description": "Not for sale yet: five interviews with resorts, free-trade zones and logistics firms in the Dominican Republic decide if staff alerts are worth building.",
+    "title": "Hurricane staff alerts for Dominican resorts | Jeiperd",
+    "description": "Not for sale yet: five interviews with Dominican resorts, free-trade zones and logistics firms decide if staff alerts get built. Talk for 25 minutes.",
     "canonical": "https://n20-continuidad-huracanes.vercel.app/hurricane-continuity/"
   },
   "/es/continuidad-huracanes/": {
-    "title": "Continuidad ante huracanes para resorts en RD: validación",
-    "description": "Aún no está a la venta: cinco entrevistas con resorts, zonas francas y operadores logísticos en RD deciden si vale la pena construir avisos al personal."
+    "title": "Avisos de huracán para resorts en RD | Jeiperd",
+    "description": "Aún no se vende: cinco entrevistas con resorts, zonas francas y operadores logísticos en RD deciden si se construyen avisos al personal. Conversemos."
   },
   "/es/": {
-    "title": "Continuidad ante huracanes para resorts en RD: validación",
-    "description": "Aún no está a la venta: cinco entrevistas con resorts, zonas francas y operadores logísticos en RD deciden si vale la pena construir avisos al personal.",
+    "title": "Avisos de huracán para resorts en RD | Jeiperd",
+    "description": "Aún no se vende: cinco entrevistas con resorts, zonas francas y operadores logísticos en RD deciden si se construyen avisos al personal. Conversemos.",
     "canonical": "https://n20-continuidad-huracanes.vercel.app/es/continuidad-huracanes/"
   }
 }

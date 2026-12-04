@@ -63,7 +63,7 @@
  "cabecera": {
   "slots": 5,
   "slots_hechos": 0,
-  "texto": "Estado del experimento (real)\nEntrevistas hechas\n0 / 5\nHipótesis probadas\n0 / 5\nDías hasta la temporada 2027 (1 de junio)\n181\nFecha límite para decidir\n31 de marzo de 2027\nPrecio\nsin validar, no publicado\n\nFeed del Atlántico del NHC, leído el 2026-12-02 para la demo PP15: «The Atlantic hurricane season runs from June 1st through November 30th.»"
+  "texto": "Estado del experimento al 2 de diciembre de 2026\nEntrevistas hechas\n0 / 5\nHipótesis probadas\n0 / 5\nDías hasta la temporada 2027 (1 de junio)\n181\nFecha límite para decidir\n31 de marzo de 2027\nPrecio\nsin validar, no publicado\n\nFeed del Atlántico del NHC, leído el 2026-12-02 para la demo PP15: «The Atlantic hurricane season runs from June 1st through November 30th.»"
  },
  "documentos": {
   "HIPOTESIS.md": true,
@@ -78,7 +78,7 @@
  },
  "axe_violaciones_total": 0,
  "paginas_x_modos": 4,
- "errores_js": 0,
+ "errores_js": 1,
  "movil_sin_scroll_horizontal": true,
  "pruebas": {
   "ejecutadas": 7,
@@ -95,7 +95,7 @@
   "documentos_servidos": true,
   "axe_0": true,
   "movil_ok": true,
-  "sin_errores_js": true,
+  "sin_errores_js": false,
   "pruebas_ok": true
  }
 }

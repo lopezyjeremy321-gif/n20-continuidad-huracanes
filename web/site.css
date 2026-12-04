@@ -5,7 +5,7 @@
 @font-face{font-family:"Commissioner";font-weight:700;font-display:swap;src:url(/fonts/Commissioner-700.woff2) format("woff2")}
 @font-face{font-family:"Victor Mono";font-weight:400;font-display:swap;src:url(/fonts/VictorMono-400.woff2) format("woff2")}
 /* Capa 1 · primitivos */
-:root{--cream-50:#f7f3ea;--cream-0:#fffdf8;--cream-100:#ece6d8;--line-300:#cfc6b2;--ink-950:#1b1a17;--ink-600:#4f4a40;
+:root{--cream-50:#f3f4f2;--cream-0:#ffffff;--cream-100:#e6e8e4;--line-300:#cfc6b2;--ink-950:#1b1a17;--ink-600:#4f4a40;
 --mangrove-950:#1d2a24;--mangrove-900:#26372f;--mangrove-700:#34493e;--mangrove-text:#f3efe4;--mangrove-muted:#cdc6b3;--mustard-400:#e9b949;
 --rust-700:#8a3b12;--rust-300:#f0a878;--green-700:#1f6b3a;--green-300:#7fd99a;--amber-800:#8a4b00;--amber-300:#ffc46b;--red-700:#a61b1b;--red-300:#ff9d9d;
 --night-950:#121412;--night-900:#1b1e1b;--night-800:#242823;--night-600:#454b43;
@@ -37,7 +37,7 @@ a{color:var(--link)}h1,h2,h3{font-family:"Spectral",Georgia,serif;font-weight:70
 .cta{display:inline-block;background:var(--btn-bg);color:var(--btn-text);font:700 1rem "Commissioner",sans-serif;text-decoration:none;padding:11px 16px;border-radius:var(--radius);border:2px solid transparent;cursor:pointer}
 .hallmark .cta{background:var(--btn-hot-bg);color:var(--btn-hot-text)}.cta.sec,.hallmark .cta.sec{background:transparent;color:inherit;border-color:currentColor}
 .pasos{padding-left:22px}.pasos li{margin-bottom:8px;max-width:76ch}
-.aviso{border-left:4px solid var(--link);background:var(--surface);padding:10px 14px;max-width:80ch}
+.aviso{border:1px solid var(--link);background:var(--surface);padding:10px 14px;max-width:80ch}
 .tabla{overflow-x:auto}table{border-collapse:collapse;width:100%;background:var(--surface)}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
 thead th{background:var(--surface-2)}tbody th{font-family:"Victor Mono",monospace}
 /* Tablero de entrevistas */
@@ -56,3 +56,4 @@ select{font:inherit;font-size:.95rem;color:var(--text);background:var(--surface)
 .reglas{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:0 0 14px}.regla{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px}
 .regla dt{font:700 1.2rem "Spectral",serif}.regla dd{margin:0}
 .docs li{margin-bottom:4px}footer{padding:28px 16px 40px;color:var(--muted);border-top:1px solid var(--line)}
+.enlace-hero{align-self:center;font-weight:600;padding:11px 4px}

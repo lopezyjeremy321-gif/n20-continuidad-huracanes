@@ -35,13 +35,13 @@ DOCS = [("HIPOTESIS.md", "Hypotheses (ES)", "Hipótesis"), ("GUION-ENTREVISTAS.m
 
 T = {
     "en": {
-        "title": "Hurricane continuity for resorts and free-trade zones · validation experiment",
-        "desc": "A validation page, not a sales page: five interviews with resorts, free-trade-zone companies and a logistics operator in the Dominican Republic decide whether a staff-alert and facility-status service is worth building. No prices yet.",
+        "title": "Hurricane staff alerts for Dominican resorts | Jeiperd",
+        "desc": "Not for sale yet: five interviews with Dominican resorts, free-trade zones and logistics firms decide if staff alerts get built. Talk for 25 minutes.",
         "skip": "Skip to content", "tag": "N20 · experiment, wave 3 · not for sale yet", "ol": "Español",
-        "h1": "Does warning staff before a hurricane cost a resort real money? I'm asking before I build.",
-        "hero": "Idea: internal alerts that the crisis manager approves, a shutdown checklist and a day-after facility status board for resorts, free-trade zones and logistics operators in the Dominican Republic. Before writing a line of the private version, five interviews must show that the problem is real, that someone owns a budget and that two companies will put a pilot date in the calendar.",
+        "h1": "Hurricane staff alerts and continuity for resorts and free-trade zones in the Dominican Republic",
+        "hero": "Does warning staff before a hurricane cost a resort money? I'm asking before I build. The idea: internal alerts that the crisis manager approves, a shutdown checklist and a day-after facility status board for resorts, free-trade zones and logistics operators in the Dominican Republic. Before writing a line of the private version, five interviews must show that the problem exists, that someone owns a budget and that two companies will put a pilot date in the calendar.",
         "cta": "See the interview scorecard", "cta2": "Talk for 25 minutes",
-        "board_h": "Experiment status (real)", "hechas": "Interviews done", "hip": "Hypotheses tested", "dias": "Days until the 2027 season (June 1)",
+        "board_h": "Experiment status on December 2, 2026", "hechas": "Interviews done", "hip": "Hypotheses tested", "dias": "Days until the 2027 season (June 1)",
         "decidir": "Decision deadline", "precio": "Price", "sin_validar": "not validated, not published",
         "nhc": "The NHC's Atlantic feed, read on 2026-12-02 for the PP15 demo: “The Atlantic hurricane season runs from June 1st through November 30th.”",
         "idea_h": "The idea being tested", "idea": ["Internal alerts for staff and guests in Spanish and English, prepared when COE, INDOMET or the NHC publish a warning, and sent only after the crisis manager approves them. Always pointing to official information; no safety instructions of its own.",
@@ -60,7 +60,7 @@ T = {
         "f": {"hecha": "Done", "segmento": "Segment", "dolor": "Pain (0–3)", "proceso": "Current process", "decide": "Decision-maker identified", "presupuesto": "Budget exists", "piloto": "Accepts a pilot with a date"},
         "ent_n": "Interview {n}",
         "seg": {"resort": "Resort", "zona_franca": "Free-trade-zone company", "logistica": "Logistics operator"},
-        "dol": ["0 · no problems recalled", "1 · minor annoyance", "2 · cost money, hours or a real scare", "3 · serious or repeated"],
+        "dol": ["0 · no problems recalled", "1 · minor annoyance", "2 · cost money, hours or a serious scare", "3 · serious or repeated"],
         "pro": {"ninguno": "None", "papel": "Paper", "whatsapp": "WhatsApp groups / calls", "sistema": "A system"},
         "pre": {"si": "Yes, with an owner", "no": "No", "no_sabe": "Doesn't know"},
         "out": {"hechas": "Interviews", "dolor": "With pain ≥ 2", "pilotos": "Pilots with a date (with pain)", "presupuesto": "Budget yes", "segmento": "Segment with most pain", "decision": "Decision"},
@@ -78,13 +78,13 @@ T = {
         "docs_h": "Documents", "foot": "Jeremy López · Jeiperd Solutions · Dominican Republic (UTC-4) · Validation experiment, no client data",
     },
     "es": {
-        "title": "Continuidad ante huracanes para resorts y zonas francas · experimento de validación",
-        "desc": "Página de validación, no de venta: cinco entrevistas con resorts, empresas de zona franca y un operador logístico en RD deciden si vale la pena construir un servicio de avisos al personal y estado de instalaciones. Todavía sin precios.",
+        "title": "Avisos de huracán para resorts en RD | Jeiperd",
+        "desc": "Aún no se vende: cinco entrevistas con resorts, zonas francas y operadores logísticos en RD deciden si se construyen avisos al personal. Conversemos.",
         "skip": "Saltar al contenido", "tag": "N20 · experimento, oleada 3 · todavía no está a la venta", "ol": "English",
-        "h1": "¿Avisar al personal antes de un huracán le cuesta dinero de verdad a un resort? Lo pregunto antes de construir.",
-        "hero": "La idea: avisos internos que aprueba el gerente de crisis, una lista de cierre y el estado de las instalaciones el día después, para resorts, zonas francas y operadores logísticos en RD. Antes de escribir una línea de la versión privada, cinco entrevistas deben mostrar que el problema es real, que alguien tiene presupuesto y que dos empresas ponen fecha a un piloto.",
+        "h1": "Avisos de huracán al personal y continuidad para resorts y zonas francas en República Dominicana",
+        "hero": "¿Avisar al personal antes de un huracán le cuesta dinero a un resort? Lo pregunto antes de construir. La idea: avisos internos que aprueba el gerente de crisis, una lista de cierre y el estado de las instalaciones el día después, para resorts, zonas francas y operadores logísticos en RD. Antes de escribir una línea de la versión privada, cinco entrevistas deben mostrar que el problema existe, que alguien tiene presupuesto y que dos empresas ponen fecha a un piloto.",
         "cta": "Ver el tablero de entrevistas", "cta2": "Conversemos 25 minutos",
-        "board_h": "Estado del experimento (real)", "hechas": "Entrevistas hechas", "hip": "Hipótesis probadas", "dias": "Días hasta la temporada 2027 (1 de junio)",
+        "board_h": "Estado del experimento al 2 de diciembre de 2026", "hechas": "Entrevistas hechas", "hip": "Hipótesis probadas", "dias": "Días hasta la temporada 2027 (1 de junio)",
         "decidir": "Fecha límite para decidir", "precio": "Precio", "sin_validar": "sin validar, no publicado",
         "nhc": "Feed del Atlántico del NHC, leído el 2026-12-02 para la demo PP15: «The Atlantic hurricane season runs from June 1st through November 30th.»",
         "idea_h": "La idea que se pone a prueba", "idea": ["Avisos internos para empleados y huéspedes en español e inglés, preparados cuando el COE, el INDOMET o el NHC publican un aviso, y enviados solo después de que el gerente de crisis los aprueba. Siempre remiten a la información oficial; sin instrucciones de seguridad propias.",
@@ -103,7 +103,7 @@ T = {
         "f": {"hecha": "Hecha", "segmento": "Segmento", "dolor": "Dolor (0–3)", "proceso": "Proceso actual", "decide": "Identificó quién decide", "presupuesto": "Hay presupuesto", "piloto": "Acepta un piloto con fecha"},
         "ent_n": "Entrevista {n}",
         "seg": {"resort": "Resort", "zona_franca": "Empresa de zona franca", "logistica": "Operador logístico"},
-        "dol": ["0 · no recuerda problemas", "1 · molestia menor", "2 · le costó dinero, horas o un susto real", "3 · grave o repetido"],
+        "dol": ["0 · no recuerda problemas", "1 · molestia menor", "2 · le costó dinero, horas o un buen susto", "3 · grave o repetido"],
         "pro": {"ninguno": "Ninguno", "papel": "Papel", "whatsapp": "Grupos de WhatsApp / llamadas", "sistema": "Un sistema"},
         "pre": {"si": "Sí, con dueño", "no": "No", "no_sabe": "No sabe"},
         "out": {"hechas": "Entrevistas", "dolor": "Con dolor ≥ 2", "pilotos": "Pilotos con fecha (con dolor)", "presupuesto": "Presupuesto sí", "segmento": "Segmento con más dolor", "decision": "Decisión"},
@@ -172,7 +172,7 @@ def page(lang: str, path: str) -> str:
     return head(lang, t, path) + f"""<script type="application/json" id="datos-validacion">{json.dumps(datos, ensure_ascii=False).replace("</", "<\\/")}</script></head>
 <body><a class="skip" href="#main">{t["skip"]}</a>
 <header class="hallmark"><div class="bar"><span class="tag">{t["tag"]}</span><a href="{otro}" hreflang="{"en" if es else "es"}" lang="{"en" if es else "es"}">{t["ol"]}</a></div>
-<div class="hero"><div><h1>{E(t["h1"])}</h1><p>{E(t["hero"])}</p><p class="acciones"><a class="cta" href="#tablero">{t["cta"]}</a><a class="cta sec" href="{CAL}">{t["cta2"]}</a></p></div>
+<div class="hero"><div><h1>{E(t["h1"])}</h1><p>{E(t["hero"])}</p><p class="acciones"><a class="cta" href="#tablero">{t["cta"]}</a> <a class="enlace-hero" href="{CAL}">{t["cta2"]}</a></p></div>
 <div class="cuaderno"><h2>{t["board_h"]}</h2><div class="slots" role="img" aria-label="{ENTREVISTAS_HECHAS} / {META}">{slots}</div>
 <dl><div><dt>{t["hechas"]}</dt><dd class="cifra">{ENTREVISTAS_HECHAS} / {META}</dd></div><div><dt>{t["hip"]}</dt><dd class="cifra">0 / {len(t["hips"])}</dd></div>
 <div><dt>{t["dias"]}</dt><dd class="cifra">{dias}</dd></div><div><dt>{t["decidir"]}</dt><dd>{fecha(DECIDIR, lang)}</dd></div><div><dt>{t["precio"]}</dt><dd>{t["sin_validar"]}</dd></div></dl>

@@ -27,10 +27,10 @@ def ratio(a, b):
 
 PARES = {}
 for c in ("#1b1a17", "#4f4a40", "#8a3b12"):
-    for f in ("#f7f3ea", "#fffdf8", "#ece6d8"):
+    for f in ("#f3f4f2", "#ffffff", "#e6e8e4"):
         PARES[f"claro {c} sobre {f}"] = (c, f)
 for c in ("#1f6b3a", "#8a4b00", "#a61b1b"):
-    PARES[f"decisión {c}"] = (c, "#fffdf8")
+    PARES[f"decisión {c}"] = (c, "#ffffff")
 for c in ("#f3efe4", "#cdc6b3", "#e9b949"):
     for f in ("#1d2a24", "#26372f", "#34493e", "#141d19"):
         PARES[f"cabecera {c} sobre {f}"] = (c, f)
