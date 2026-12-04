@@ -1,0 +1,54 @@
+{
+  "/": [
+    {
+      "q": "Can I buy a hurricane staff alert system for my resort in the Dominican Republic for the 2027 season?",
+      "a": "Not yet: this is an experiment and nothing is for sale. Five interviews with resorts, free-trade-zone companies and logistics operators must first show that the problem is real, that someone owns a budget and that two companies will put a pilot date in the calendar."
+    },
+    {
+      "q": "How much will hurricane continuity alerts cost a resort or free-trade-zone company?",
+      "a": "There is no price yet, on purpose. The model to test is a setup fee plus a seasonal monthly fee, and the number will come after the interviews, from what each company says the last season cost them."
+    },
+    {
+      "q": "What happens in the 25-minute interview about hurricane preparedness?",
+      "a": "It covers past facts only, with no selling, and the PP15 demo is shown only at the end. Nobody has been contacted yet."
+    },
+    {
+      "q": "Would staff alerts go out automatically when COE, INDOMET or the NHC issues a hurricane warning?",
+      "a": "No. Alerts would be prepared when COE, INDOMET or the NHC publish a warning and sent only after the crisis manager approves them, always pointing to official information with no safety instructions of their own."
+    },
+    {
+      "q": "What happens if the five interviews are not done by March 31, 2027?",
+      "a": "The answer for the 2027 season is stop, because a pilot starting in June would be too late. The go criterion is at least 3 interviews with pain of 2 or more, 2 pilots with a date and 1 budget with an owner."
+    },
+    {
+      "q": "Is there a demo of the hurricane alert system I can look at?",
+      "a": "Yes, the technical proof is a public demo, PP15, with fictitious shelters and simulated sending. It is a demo, not a client deployment."
+    }
+  ],
+  "/es/": [
+    {
+      "q": "¿Puedo contratar un sistema de alertas de huracán para el personal de mi resort en República Dominicana para la temporada 2027?",
+      "a": "Todavía no: es un experimento y no hay nada a la venta. Antes, cinco entrevistas con resorts, empresas de zona franca y operadores logísticos deben mostrar que el problema es real, que alguien tiene un presupuesto y que dos empresas pondrán fecha a un piloto."
+    },
+    {
+      "q": "¿Cuánto costarán las alertas de continuidad ante huracanes para un resort o una empresa de zona franca?",
+      "a": "Todavía no hay precio, a propósito. El modelo a probar es una cuota de montaje más una cuota mensual de temporada, y la cifra saldrá de las entrevistas, de lo que cada empresa diga que le costó la última temporada."
+    },
+    {
+      "q": "¿Qué pasa en la entrevista de 25 minutos sobre preparación para huracanes?",
+      "a": "Se habla solo de hechos pasados, sin vender, y la demo PP15 se enseña al final. Todavía no se ha contactado a nadie."
+    },
+    {
+      "q": "¿Las alertas al personal saldrían solas cuando el COE, el INDOMET o el NHC emitan un aviso de huracán?",
+      "a": "No. Las alertas se prepararían cuando el COE, el INDOMET o el NHC publiquen un aviso y solo saldrían cuando el gerente de crisis las apruebe, siempre remitiendo a la información oficial y sin instrucciones de seguridad propias."
+    },
+    {
+      "q": "¿Qué pasa si las cinco entrevistas no están hechas el 31 de marzo de 2027?",
+      "a": "La respuesta para la temporada 2027 es cortar, porque un piloto que empiece en junio llega tarde. Para seguir hacen falta al menos 3 entrevistas con dolor de 2 o más, 2 pilotos con fecha y 1 presupuesto con dueño."
+    },
+    {
+      "q": "¿Hay una demo del sistema de alertas de huracán que pueda ver?",
+      "a": "Sí, la prueba técnica es una demo pública, PP15, con refugios ficticios y envío simulado. Es una demo, no una instalación en un cliente."
+    }
+  ]
+}
