@@ -1,5 +1,8 @@
 # N20 · Continuidad ante huracanes para resorts y zonas francas (experimento de validación)
 
+> **¿Lo quieres hecho en tu negocio?** Este repositorio es la demo de un servicio de Jeiperd Solutions:
+> [Todos los servicios](https://jeiperd-servicios.vercel.app/es/todos-los-servicios/) · [English](https://jeiperd-servicios.vercel.app/all-services/)
+
 **No es una página de venta.** La lista auditada convirtió N20 en un **EXPERIMENTO** (oleada 3): antes de construir la versión privada (avisos internos aprobados por el gerente de crisis, lista de cierre y estado de instalaciones el día después) hay que hacer **5 entrevistas** a resorts, empresas de zona franca y un operador logístico en RD, y aplicar un criterio de corte. **Sin precios publicados.** Las licitaciones de organismos multilaterales quedan para después.
 
 Página: https://n20-continuidad-huracanes.vercel.app/es/continuidad-huracanes/ · English: https://n20-continuidad-huracanes.vercel.app/hurricane-continuity/ · [English README](README.en.md)

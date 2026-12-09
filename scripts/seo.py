@@ -79,7 +79,7 @@ def _org() -> dict:
     org = {"@type": "ProfessionalService", "@id": url + "#org", "name": n.get("nombre") or "Jeiperd Solutions", "url": url,
            "email": n.get("email") or "jeremy@jeiperdservices.com",
            "founder": {"@type": "Person", "name": n.get("fundador") or "Jeremy López"},
-           "availableLanguage": n.get("idiomas") or ["en", "es"]}
+           "knowsLanguage": n.get("idiomas") or ["en", "es"]}
     logo = n.get("logo")
     if logo and logo.startswith("https://jeiperdsolutions.com/"):
         # el logo de la web principal solo se publica si el archivo existe en jeiperd-web (hoy da 404)
