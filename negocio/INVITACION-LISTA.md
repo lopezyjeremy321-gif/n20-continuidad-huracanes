@@ -1,7 +1,7 @@
 # Invitación lista para enviar (NO ENVIADA · Jeremy debe aprobarla y enviarla él)
 
 Basada en `MENSAJES-BORRADOR.md`. Cambios: pide **20 minutos** (el borrador y el guion dicen 25; si se mantiene la invitación de 20, recortar el guion: por ejemplo, bloque 1 a 6 min y bloque 3 a 4 min), firma con empresa y ciudad, y añade línea para darse de baja.
-Antes de enviar: sustituir **[dirección postal]**, **[nombre de la empresa]** y, si se conoce, el saludo; decidir si se incluye el enlace de agenda (cal.com) que figura en el borrador.
+Antes de enviar: sustituir **Calle María Teresa Mirabal, Santo Domingo Este 11802, República Dominicana**, **[nombre de la empresa]** y, si se conoce, el saludo; decidir si se incluye el enlace de agenda (cal.com) que figura en el borrador.
 Destinatarios posibles: `OBJETIVOS-ENTREVISTAS.md` (solo canales genéricos de empresa) y gremios de `ACTORES-RD.md`.
 
 ---
@@ -24,7 +24,7 @@ Destinatarios posibles: `OBJETIVOS-ENTREVISTAS.md` (solo canales genéricos de e
 >
 > Jeremy López · Jeiperd Solutions · Santo Domingo, RD
 > jeremy@jeiperdservices.com
-> [dirección postal]
+> Calle María Teresa Mirabal, Santo Domingo Este 11802, República Dominicana
 >
 > Si prefiere no recibir más mensajes míos, responda «no» y no volveré a escribirle.
 
